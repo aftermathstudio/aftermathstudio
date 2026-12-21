@@ -17,9 +17,16 @@ Some are small tools that make one thing better, some are bigger services you ca
 
 ### Projects
 
-| | What it is | |
-| --- | --- | --- |
-| **[Clutch Pad](https://github.com/aftermathstudio/clutch-pad)** | Turns a spare tablet into a live Counter-Strike 2 and Discord panel. Windows, iPad and Android. | [Download](https://github.com/aftermathstudio/clutch-pad/releases/latest) |
+<table>
+<tr>
+<td width="140" align="center"><a href="https://github.com/aftermathstudio/clutch-pad"><img src="https://raw.githubusercontent.com/aftermathstudio/clutch-pad/main/docs/icon.png" width="96" alt="Clutch Pad"></a></td>
+<td><a href="https://github.com/aftermathstudio/clutch-pad"><b>Clutch Pad</b></a><br>
+Turns a spare tablet into a live Counter-Strike 2 and Discord panel: score, money, the map, your stats, a buy tip, match cards and voice controls. Windows, iPad and Android.<br><br>
+<a href="https://github.com/aftermathstudio/clutch-pad/releases/latest/download/ClutchPad.exe"><img src="https://img.shields.io/badge/Download-ClutchPad.exe-f0b03a?style=flat-square&amp;logo=windows&amp;logoColor=white&amp;labelColor=12161c" alt="Download"></a>
+<img src="https://img.shields.io/github/v/release/aftermathstudio/clutch-pad?style=flat-square&amp;label=version&amp;color=26303b&amp;labelColor=12161c" alt="Version">
+<img src="https://img.shields.io/github/stars/aftermathstudio/clutch-pad?style=flat-square&amp;color=26303b&amp;labelColor=12161c" alt="Stars"></td>
+</tr>
+</table>
 
 More projects are on the way. Watch this profile or star a repository to hear about new ones.
 
