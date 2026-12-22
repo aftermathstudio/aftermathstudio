@@ -27,6 +27,14 @@ Turns a spare tablet into a live Counter-Strike 2 and Discord panel: score, mone
 <img src="https://img.shields.io/github/v/release/aftermathstudio/clutch-pad?style=flat-square&amp;label=version&amp;color=26303b&amp;labelColor=12161c" alt="Version">
 <img src="https://img.shields.io/github/stars/aftermathstudio/clutch-pad?style=flat-square&amp;color=26303b&amp;labelColor=12161c" alt="Stars"></td>
 </tr>
+<tr>
+<td width="140" align="center"><a href="https://github.com/aftermathstudio/keepers"><img src="https://raw.githubusercontent.com/aftermathstudio/keepers/main/docs/icon.png" width="96" alt="Keepers"></a></td>
+<td><a href="https://github.com/aftermathstudio/keepers"><b>Keepers</b></a><br>
+Picks the best photos out of thousands, fast: flip through a folder at full size, press Space on the good ones, and copy them anywhere. Your originals are never touched. Windows.<br><br>
+<a href="https://github.com/aftermathstudio/keepers/releases/latest/download/Keepers.exe"><img src="assets/download-keepers.png" width="230" alt="Download Keepers for Windows"></a><br>
+<img src="https://img.shields.io/github/v/release/aftermathstudio/keepers?style=flat-square&amp;label=version&amp;color=26303b&amp;labelColor=12161c" alt="Version">
+<img src="https://img.shields.io/github/stars/aftermathstudio/keepers?style=flat-square&amp;color=26303b&amp;labelColor=12161c" alt="Stars"></td>
+</tr>
 </table>
 
 More projects are on the way. Watch this profile or star a repository to hear about new ones.
